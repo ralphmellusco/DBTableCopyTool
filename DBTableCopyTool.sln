@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.3.11222.16 d18.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DBTableCopyTool", "DBTableCopyTool.csproj", "{AC65A327-97CB-05F8-8E90-16A704E8BAEC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AC65A327-97CB-05F8-8E90-16A704E8BAEC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC65A327-97CB-05F8-8E90-16A704E8BAEC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC65A327-97CB-05F8-8E90-16A704E8BAEC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC65A327-97CB-05F8-8E90-16A704E8BAEC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9CE67E5C-496A-4D54-8D30-071BC1A0DA5B}
+	EndGlobalSection
+EndGlobal
